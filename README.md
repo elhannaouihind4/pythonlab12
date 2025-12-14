@@ -1,0 +1,5 @@
+![Capture d’écran 2025-12-14 120706](https://github.com/user-attachments/assets/1d6701a8-0a60-4155-8616-898c07753e3c)
+![Capture d’écran 2025-12-14 120748](https://github.com/user-attachments/assets/fb9b7f3d-74d9-4248-a5ff-5f158d6264c0)
+![Capture d’écran 2025-12-14 121552](https://github.com/user-attachments/assets/bb808a4f-7dd4-47b9-89ba-4eee95cf1fc2)
+![Capture d’écran 2025-12-14 121621](https://github.com/user-attachments/assets/29c330bd-b97a-4cc7-9273-7a129ceb61f6)
+![Capture d’écran 2025-12-14 121652](https://github.com/user-attachments/assets/a86e5b01-a04b-4103-8f7e-f2693658e389)
